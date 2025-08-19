@@ -1,0 +1,387 @@
+* {
+  margin: 0;
+  font-family: "Alegreya Sans", sans-serif;
+}
+
+p,
+ul {
+  word-spacing: 5px;
+}
+
+h2 {
+  color: #3e3b3b;
+  font-size: 35px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+/* *sec1 style */
+.sec1 {
+  background-image: url(./images/drew-coffman-1872.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  color: whitesmoke;
+}
+
+.container {
+  width: 75%;
+  margin-inline: auto;
+  vertical-align: middle;
+}
+
+.navbar {
+  padding-top: 20px;
+}
+
+.logo {
+  float: left;
+}
+
+.list {
+  padding-top: 20px;
+  float: right;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+.list ul li {
+  display: inline-block;
+}
+
+.logo img {
+  width: 200px;
+}
+
+.list ul li a {
+  color: whitesmoke;
+  font-size: 20px;
+  font-weight: 400;
+  margin: 8px;
+  text-decoration: none;
+  font-family: "Alegreya", serif;
+}
+
+.header {
+  padding-top: 150px;
+  width: 75%;
+  text-align: center;
+  margin-inline: auto;
+}
+
+.header h4 {
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.header h1 {
+  font-size: 70px;
+  font-family: "Alegreya", serif;
+  padding-block: 5px 20px;
+  font-weight: 500;
+}
+
+.header p {
+  font-size: 25px;
+  padding-bottom: 40px;
+  font-weight: 400;
+}
+
+.button1 {
+  background-color: #8e7755;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 3px;
+  border: 2px solid #8e7755;
+  color: whitesmoke;
+  font-size: 18px;
+  margin-inline: 5px;
+}
+
+.button2 {
+  background-color: transparent;
+  padding: 10px 15px;
+  border-radius: 3px;
+  border: 2px solid;
+  color: whitesmoke;
+  font-size: 18px;
+  margin-inline: 5px;
+}
+
+/* *sec2 style */
+.sec2 {
+  padding-block: 50px;
+  margin-inline: auto;
+  margin-block: auto;
+  color: #5a5040;
+}
+
+.img {
+  width: 49.8%;
+  display: inline-block;
+  vertical-align: middle;
+  padding-block: 20px;
+}
+
+.content {
+  width: 49.8%;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+div img {
+  width: 100%;
+}
+
+.sec2 .inner {
+  box-sizing: padding-box;
+  margin: 60px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: solid 0.5px #8e7755;
+  margin: 10px;
+  vertical-align: middle;
+}
+
+ul {
+  list-style: none;
+}
+
+.inner p,
+.inner ul li span {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+/* *sec3 style */
+.sec3 {
+  background-color: #f8f8f8;
+  padding-block: 50px;
+  margin-inline: auto;
+  margin-block: auto;
+  color: #5a5040;
+  vertical-align: middle;
+}
+
+.sec3 .container .inner {
+  margin-right: 50px;
+}
+
+/* *sec4 style */
+.sec4 {
+  text-align: center;
+  padding-block: 80px;
+  color: #5a5040;
+}
+
+.sec4 .container .cards .card .inner {
+  box-sizing: padding-box;
+  padding: 20px;
+}
+
+.cards > .inner {
+  padding: 0;
+  margin: -20px;
+}
+
+.card {
+  width: 33.3%;
+  float: left;
+}
+
+.clear-fix {
+  clear: left;
+}
+
+.card .img {
+  width: 100%;
+}
+
+.container .cards {
+  width: 100%;
+  margin: 0;
+}
+
+.sec4 p {
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.sec4 h3 {
+  font-size: 25px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+/* *sec5 style */
+.sec5 {
+  padding-block: 50px;
+  margin-inline: auto;
+  margin-block: auto;
+  color: #5a5040;
+  padding-block: 80px;
+  background-color: #f8f8f8;
+}
+
+.icon5 {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: solid 0.5px;
+  margin: 10px;
+  vertical-align: middle;
+  background-color: #8e7755;
+}
+
+.sec5 ul {
+  color: #5a5040;
+}
+
+.sec5 .container .content {
+  float: left;
+  width: 49.8%;
+}
+
+.map {
+  float: right;
+  width: 49.8%;
+  padding-top: 15px;
+}
+
+.sec5 .clear-fix {
+  clear: both;
+}
+
+.map iframe {
+  width: 100%;
+}
+
+/* &footer */
+.footer {
+  margin-inline: auto;
+  margin-block: auto;
+}
+
+.cont {
+  width: 24%;
+  float: left;
+  padding: 5px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #949495;
+}
+
+.clear-fix {
+  clear: left;
+}
+
+.licon {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  margin: 5px;
+  vertical-align: middle;
+}
+
+.arrow {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+
+.footer1 {
+  background-color: #403d38;
+  padding-block: 50px;
+}
+
+.footer2 {
+  text-align: center;
+  background-color: #34332f;
+  color: #949495;
+  padding-block: 40px;
+}
+
+.footer .social {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  margin: 5px;
+  border: #8e7755 0.5px solid;
+  background-color: #484540;
+}
+
+ul {
+  margin-left: -40px;
+}
+
+.footer1 li {
+  margin-block: 10px;
+}
+
+h4 {
+  padding-block: 20px;
+  color: whitesmoke;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.last .bakery {
+  width: 350px;
+  margin: 10px;
+}
+
+hr {
+  border: none;
+  background-color: #484540;
+  height: 1px;
+}
+
+.logos {
+  padding-block: 20px;
+}
+
+.footer .footer1 .container .cont .contact {
+  background-image: url(./images/contact-details-map\ 2.png);
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* !gallery */
+.gheader {
+  text-align: center;
+  background-color: #f8f8f8;
+  padding-block: 50px;
+  font-family: "Alegreya", serif;
+  font-size: 20px;
+}
+
+.images {
+  width: 80%;
+  margin-inline: auto;
+  padding-block: 50px;
+}
+
+.in-img {
+  width: 33.3%;
+  height: 500px;
+  float: left;
+}
+
+.clear-fix {
+  clear: left;
+}
+
+.in-img img {
+  width: 100%;
+  height: 450px;
+  width: 400px;
+}
